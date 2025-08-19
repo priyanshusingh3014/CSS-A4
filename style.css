@@ -1,0 +1,157 @@
+.container1{
+    border: 2px solid red;
+    border-radius: 18px;
+    background-color: rgb(226, 213, 213);
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    margin: 0px 300px 0px 300px;
+}
+
+h2{
+    text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(
+    to right,
+    red, green, yellow);
+}
+
+.item{
+    border: 2px solid red;
+    border-radius: 15px;
+    background-color: skyblue;
+    /* margin: 0px 600px 0px 600px; */
+    width: 300px;
+    box-sizing: border-box;
+    margin: 0px 10px 0px 10px;
+    padding: 5px;
+    height: 117px;
+    width: 400px;
+}
+
+.container3{
+    background-color: peachpuff;
+    border-radius: 15px;
+    border: 2px solid blue;
+    display: flex;
+    flex-direction: row;
+    height:250px ;
+}
+
+
+#myclass{
+    position: relative;
+    top: 120px;
+    right: 760px;
+}
+
+li{
+    font-weight: bold;
+}
+
+.color{
+    text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(
+    to right,
+    red, yellow, red);
+}
+
+
+.box{
+    background-color: yellow;
+    border: 2px solid red;
+    border-radius: 15px;
+    width: 205px;
+    padding-left: 10px;
+    text-decoration: underline;
+    color: red;
+    /* display: flex; */
+    margin: 0px 0px 0px 60px;
+}
+
+.container4{
+    background-image:radial-gradient(
+        blue,
+        white,
+        green
+    );
+    border: 2px solid black;
+    display: flex;
+    padding: 35px;
+    justify-content: space-evenly;
+}
+
+
+.container5{
+    border: 2px solid black;
+    height: 377px;
+}
+
+.box1{
+    background-color: red;
+    color: white;
+    text-align: center;
+    font-size: x-large;
+}
+
+.box2{
+    color: white;
+    background-color: bisque;
+}
+
+.box3{
+    color: white;
+    background-color: pink;
+}
+
+.box4{
+color: white;
+background-color: blue;
+}
+
+.box5{
+
+    color: white;
+    background-color: orange;
+}
+
+.boxes{
+    width: 400px;
+    font-size: large;
+    height: 100px;
+}
+
+
+.inner{
+    display: flex;
+}
+
+.mybox{
+    height: 100px;
+    font-size: large;
+    width: 1200px;
+    margin-top: -120px;
+}
+
+.last{
+    color: black;
+    background-color: skyblue;
+    font-size: x-large;
+    text-align: center;
+}
+
+
+.mybox1{
+    position: relative;
+    left: 6px;
+    color: white;
+    background-color: black;
+    text-decoration: underline;
+    width: 150px;
+    height: 210px;
+
+}
+
